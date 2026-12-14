@@ -71,11 +71,9 @@ Full details, CVSS vectors, impact and remediation for each finding are in
 
 ## Why this lab
 
-Most student pentest labs are flat networks against a single pre-built vulnerable VM
-(e.g. Metasploitable). This build instead uses a real stateful firewall (pfSense) with
-its own routing and logging, dynamic OSPF routing across four routers, and genuine
-network segmentation, so that "lateral movement" and "segmentation bypass" are real,
-demonstrable network-layer events, not just a narrative device.
+This build uses a real stateful firewall (pfSense) with its own routing and 
+logging, dynamic OSPF routing across four routers, and genuine network segmentation, 
+so that "lateral movement" and "segmentation bypass" are real, demonstrable network-layer events, not just a narrative device.
 
 Deliberately out of scope: Active Directory misconfiguration attacks (Kerberoasting,
 AS-REP roasting) were investigated and set aside, since abusing a protocol design
