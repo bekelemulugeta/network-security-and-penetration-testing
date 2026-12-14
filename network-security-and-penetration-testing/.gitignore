@@ -1,0 +1,15 @@
+# VM disk images / snapshots: never commit these
+*.vdi
+*.vmdk
+*.qcow2
+*.ova
+*.vbox
+
+# Secrets / environment
+.env
+*.pem
+*.key
+
+# OS junk
+.DS_Store
+Thumbs.db
